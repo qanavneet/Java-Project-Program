@@ -64,7 +64,7 @@ public class IfStatementCondition {
 		
 		// Bonus Check if failed any subject marks less then 35 using AND Operator
 		
-		if (!(English <35 && Maths <35 && Science <35))
+		if (!(English >35 && Maths >35 && Science >35))
 		{
 			System.out.println("Failed due to low score in at least one subject. Using AND Operator");
 		}
@@ -72,4 +72,5 @@ public class IfStatementCondition {
 	}
 
 }
+
 
